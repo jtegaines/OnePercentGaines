@@ -5,63 +5,113 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OnePercentGaines | Coaching & Programs</title>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <meta name="description" content="Coaching, training programs, and in-person sessions by OnePercentGaines.">
   <style>
+    :root {
+      --bg1: #0f172a;
+      --bg2: #1e293b;
+      --accent: #38bdf8;
+      --accent2: #0ea5e9;
+      --muted: #94a3b8;
+      --ink: #0f172a;
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
-      background: linear-gradient(180deg, #0f172a, #1e293b);
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, var(--bg1), var(--bg2));
       color: white;
       text-align: center;
       padding: 40px 20px;
     }
+    .card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 16px;
+      padding: 28px 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
     .logo {
-      font-size: 2.4rem;
-      font-weight: bold;
-      margin-bottom: 8px;
-      color: #38bdf8;
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--accent);
       text-transform: uppercase;
       letter-spacing: 2px;
     }
     .handle {
-      font-size: 1rem;
-      color: #94a3b8;
-      margin-bottom: 25px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 18px;
     }
     .intro {
-      font-size: 1.1rem;
-      margin-bottom: 30px;
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+      color: #e5e7eb;
     }
-    .link-btn {
+    .btn {
       display: block;
-      background: #38bdf8;
-      color: #0f172a;
       text-decoration: none;
-      padding: 15px;
-      margin: 15px auto;
-      border-radius: 8px;
-      font-weight: bold;
-      width: 80%;
-      max-width: 350px;
-      transition: all 0.2s ease-in-out;
+      font-weight: 800;
+      padding: 16px 18px;
+      margin: 14px auto;
+      width: 90%;
+      max-width: 420px;
+      border-radius: 12px;
+      transition: transform .15s ease, box-shadow .15s ease, opacity .2s;
+      border: 2px solid transparent;
     }
-    .link-btn:hover {
-      background: #0ea5e9;
-      transform: scale(1.05);
+    .btn:hover { transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--ink);
+      box-shadow: 0 8px 20px rgba(56,189,248, .35);
     }
+    .btn-primary:hover { background: var(--accent2); }
+    .btn-secondary {
+      background: rgba(255,255,255, .08);
+      border-color: rgba(255,255,255, .12);
+      color: #fff;
+    }
+    .disclaimer { margin-top: 22px; font-size: .85rem; color: var(--muted); }
     footer {
-      margin-top: 40px;
+      margin-top: 28px;
       font-size: 0.85rem;
-      color: #94a3b8;
+      color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <div class="logo">OnePercentGaines</div>
-  <div class="handle">@onepercentgaines</div>
-  <div class="intro">Choose your path to get stronger, faster, and healthier.</div>
+  <div class="card">
+    <div class="logo">OnePercentGaines</div>
+    <div class="handle">@onepercentgaines</div>
+    <div class="intro">Choose your path to get stronger, faster, and healthier.</div>
 
-  <a href="https://calendly.com/" target="_blank" class="link-btn">📍 1:1 In-Person Training</a>
-  <a href="https://trainerize.com/" target="_blank" class="link-btn">💻 Online Training</a>
-  <a href="https://gumroad.com/" target="_blank" class="link-btn">📄 Training Programs (PDF)</a>
+    <!-- Stan Store main hub -->
+    <a href="https://stan.store/jtegaines?utm_source=instagram&utm_medium=bio&utm_campaign=opg_store" target="_blank" class="btn btn-primary">
+      🛒 Visit the OnePercentGaines Store (Stan)
+    </a>
+
+    <!-- In‑Person Training -->
+    <a href="https://stan.store/jtegaines/p/11-inperson-training-" target="_blank" class="btn btn-secondary">
+      📍 1:1 In‑Person Training
+    </a>
+
+    <!-- Programs -->
+    <a href="https://stan.store/jtegaines/p/8week-basic-strength-training-program" target="_blank" class="btn btn-secondary">
+      🏋️ 8‑Week Basic Strength Training Program
+    </a>
+    <a href="https://stan.store/jtegaines/p/12week-offseason-training-program" target="_blank" class="btn btn-secondary">
+      🏆 12‑Week Offseason Training Program
+    </a>
+
+    <!-- Placeholder for Online Coaching -->
+    <a href="#" target="_blank" class="btn btn-secondary">💻 Online Training (Monthly)</a>
+
+    <div class="disclaimer">Replace the “#” in the Online Training button with your actual URL when ready.</div>
+  </div>
 
   <footer>© 2025 OnePercentGaines. All rights reserved.</footer>
 </body>
